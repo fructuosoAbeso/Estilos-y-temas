@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Tema base de la aplicación -->
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- Color de fondo de la ventana -->
+        <item name="android:windowBackground">@color/color_fondo</item>
+        <!-- Color del texto por defecto -->
+        <item name="android:textColor">@color/color_texto</item>
+        <!-- Fuente serif -->
+        <item name="android:fontFamily">serif</item>
+    </style>
+
+    <!-- Estilo para títulos -->
+    <style name="EstiloTitulo" parent="@android:style/TextAppearance.Large">
+        <item name="android:textColor">@color/color_texto</item>
+        <item name="android:fontFamily">serif</item>
+    </style>
+
+    <!-- Estilo para botones -->
+    <style name="EstiloBoton">
+        <item name="android:background">@drawable/fondo_boton</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+</resources>
